@@ -5,7 +5,7 @@ runs:
   using: "composite"
   steps:
     - name: Set up Bun
-      uses: wevm/actions/vendor/oven-sh/setup-bun/v2.2.0@b518cf981b50a4c745a8b7335fc693f34b108a75 # v1.0.1
+      uses: wevm/actions/vendor/oven-sh/setup-bun/v2.2.0@a48ae01b0813ecd847b1edfaaff27c7271c9a6fb # v1.0.6
       with:
         bun-version: 1.4.4
 
